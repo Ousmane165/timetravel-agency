@@ -6,7 +6,7 @@ Membres du groupe :
 
 Livrables à déposer :
 1. URL de la webapp déployée : https://timetravel-agency-kappa-nine.vercel.app/
-2. Repository GitHub : 
+2. Repository GitHub : https://github.com/Ousmane165/timetravel-agency.git
 3. Fichier README.md inclus dans le projet
 4. Code source complet inclus dans le ZIP
 

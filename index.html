@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TimeTravel Agency — Webapp Interactive</title>
+  <meta name="description" content="Agence de voyage temporel de luxe avec destinations interactives, chatbot IA simulé et quiz personnalisé." />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-orb orb-1"></div>
+  <div class="background-orb orb-2"></div>
+
+  <header class="site-header">
+    <a href="#hero" class="brand">
+      <span class="brand-mark">TA</span>
+      <span>TimeTravel Agency</span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#agency">Agence</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#reservation">Réservation</a>
+    </nav>
+    <a href="#destinations" class="header-cta">Explorer</a>
+  </header>
+
+  <main>
+    <section id="hero" class="hero reveal">
+      <div class="hero-content">
+        <p class="eyebrow">Agence premium de voyages temporels</p>
+        <h1>Voyagez dans les plus grandes époques de l’Histoire.</h1>
+        <p class="hero-text">Découvrez Paris 1889, la Renaissance florentine ou le Crétacé grâce à une expérience digitale immersive, élégante et guidée par un assistant intelligent.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#destinations">Voir les destinations</a>
+          <button class="btn secondary" id="openChatHero" type="button">Parler à l’agent IA</button>
+        </div>
+        <div class="trust-row">
+          <span>3 destinations</span>
+          <span>Conseils IA</span>
+          <span>Réservation rapide</span>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Aperçu de voyage temporel">
+        <div class="video-sim">
+          <div class="portal-ring"></div>
+          <div class="portal-core"></div>
+        </div>
+        <div class="hero-card-footer">
+          <span>Portail temporel actif</span>
+          <strong>1889 → -65M → 1504</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="agency" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Notre agence</p>
+        <h2>Une expérience de voyage fictive, pensée comme une marque de luxe.</h2>
+      </div>
+      <div class="agency-grid">
+        <article>
+          <h3>Immersion historique</h3>
+          <p>Chaque destination est scénarisée avec une ambiance, des conseils pratiques, des activités et une promesse d’émerveillement.</p>
+        </article>
+        <article>
+          <h3>Interface responsive</h3>
+          <p>Navigation claire : Header, Hero, Destinations, Quiz, Chatbot, Réservation et Footer, optimisée mobile-first.</p>
+        </article>
+        <article>
+          <h3>IA conversationnelle</h3>
+          <p>Un agent virtuel répond aux questions, guide le choix de destination et explique les offres proposées.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="destinations" class="section reveal">
+      <div class="section-heading centered">
+        <p class="eyebrow">Galerie interactive</p>
+        <h2>Choisissez votre époque.</h2>
+        <p>Trois expériences premium inspirées du projet TimeTravel Agency.</p>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card" data-destination="Paris 1889">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80" alt="Paris et Tour Eiffel" />
+          <div class="card-content">
+            <span class="tag">Belle Époque</span>
+            <h3>Paris 1889</h3>
+            <p>Admirez l’Exposition Universelle, les cafés élégants, les boulevards animés et la naissance de la Tour Eiffel.</p>
+            <ul>
+              <li>Prix : à partir de 8 900 €</li>
+              <li>Idéal : architecture, élégance, culture</li>
+              <li>Durée recommandée : 3 jours</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="destination-card" data-destination="Crétacé -65M">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1525877442103-5ddb2089b2bb?auto=format&fit=crop&w=1200&q=80" alt="Paysage préhistorique" />
+          <div class="card-content">
+            <span class="tag">Aventure</span>
+            <h3>Crétacé -65M</h3>
+            <p>Explorez une nature primitive, observez les dinosaures à distance sécurisée et vivez une aventure hors du temps.</p>
+            <ul>
+              <li>Prix : à partir de 12 500 €</li>
+              <li>Idéal : nature, adrénaline, découverte</li>
+              <li>Durée recommandée : 2 jours</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="destination-card" data-destination="Florence 1504">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1543429258-cc721f7c1ee6?auto=format&fit=crop&w=1200&q=80" alt="Florence Renaissance" />
+          <div class="card-content">
+            <span class="tag">Renaissance</span>
+            <h3>Florence 1504</h3>
+            <p>Rencontrez l’esprit artistique de la Renaissance, entre ateliers, palais, sculptures et chefs-d’œuvre de Michel-Ange.</p>
+            <ul>
+              <li>Prix : à partir de 9 700 €</li>
+              <li>Idéal : art, musées, architecture</li>
+              <li>Durée recommandée : 4 jours</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="quiz" class="section quiz-section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Personnalisation</p>
+        <h2>Quiz de recommandation intelligente</h2>
+        <p>Répondez à quatre questions et obtenez la destination temporelle la plus adaptée.</p>
+      </div>
+      <form id="quizForm" class="quiz-card">
+        <label>Quel type d’expérience recherchez-vous ?
+          <select name="experience">
+            <option value="culture">Culturelle et artistique</option>
+            <option value="nature">Aventure et nature</option>
+            <option value="elegance">Élégance et raffinement</option>
+          </select>
+        </label>
+        <label>Votre période préférée ?
+          <select name="period">
+            <option value="modern">Histoire moderne</option>
+            <option value="origins">Temps anciens et origines</option>
+            <option value="renaissance">Renaissance et classicisme</option>
+          </select>
+        </label>
+        <label>Vous préférez :
+          <select name="mood">
+            <option value="city">L’effervescence urbaine</option>
+            <option value="wild">La nature sauvage</option>
+            <option value="art">L’art et l’architecture</option>
+          </select>
+        </label>
+        <label>Votre activité idéale :
+          <select name="activity">
+            <option value="monuments">Visiter des monuments</option>
+            <option value="fauna">Observer la faune</option>
+            <option value="museums">Explorer des musées</option>
+          </select>
+        </label>
+        <button class="btn primary" type="submit">Obtenir ma recommandation</button>
+        <div id="quizResult" class="quiz-result" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="reservation" class="section reservation-section reveal">
+      <div class="section-heading centered">
+        <p class="eyebrow">Réservation</p>
+        <h2>Pré-réservez votre saut temporel.</h2>
+      </div>
+      <form id="bookingForm" class="booking-form">
+        <input type="text" name="name" placeholder="Nom complet" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <select name="destination" required>
+          <option value="">Choisir une destination</option>
+          <option>Paris 1889</option>
+          <option>Crétacé -65M</option>
+          <option>Florence 1504</option>
+        </select>
+        <input type="date" name="date" required />
+        <button class="btn primary" type="submit">Valider la demande</button>
+        <p id="bookingMessage" class="booking-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <button id="chatToggle" class="chat-toggle" aria-label="Ouvrir le chatbot">💬</button>
+  <aside id="chatbot" class="chatbot" aria-label="Agent conversationnel">
+    <div class="chat-header">
+      <div>
+        <strong>Agent Chronos</strong>
+        <span>Assistant TimeTravel Agency</span>
+      </div>
+      <button id="chatClose" aria-label="Fermer">×</button>
+    </div>
+    <div id="chatMessages" class="chat-messages">
+      <div class="bot message">Bonjour, je suis l’Agent Chronos. Posez-moi vos questions sur Paris 1889, le Crétacé ou Florence 1504.</div>
+    </div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" type="text" placeholder="Posez-moi vos questions sur les voyages temporels..." autocomplete="off" />
+      <button type="submit">Envoyer</button>
+    </form>
+  </aside>
+
+  <footer class="footer">
+    <p><strong>TimeTravel Agency</strong> — Projet pédagogique Webapp Interactive.</p>
+    <p>Groupe : BANCE Ousmane, SELLIER Louis.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

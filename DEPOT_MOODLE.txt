@@ -1,0 +1,20 @@
+TimeTravel Agency - Webapp Interactive
+
+Membres du groupe :
+- BANCE Ousmane
+- SELLIER Louis
+
+Livrables à déposer :
+1. URL de la webapp déployée : 
+2. Repository GitHub : 
+3. Fichier README.md inclus dans le projet
+4. Code source complet inclus dans le ZIP
+
+Résumé du projet :
+Nous avons réalisé une webapp interactive pour une agence fictive de voyage temporel. Le site comprend une landing page premium en dark mode, une hero section animée, une présentation de l’agence, trois destinations temporelles, un chatbot conversationnel, un quiz de recommandation personnalisé et un formulaire de pré-réservation.
+
+Technologies utilisées :
+HTML, CSS, JavaScript, animations CSS, Intersection Observer, chatbot simulé côté front-end.
+
+IA et outils utilisés :
+Assistance IA pour la génération et l’amélioration du code, chatbot simulé par règles JavaScript, images Unsplash utilisées comme placeholders.
